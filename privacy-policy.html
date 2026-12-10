@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Privacy Policy – PhysioAI</title>
+<style>body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:#f8fafc;color:#0f172a;line-height:1.65;padding:2rem 1rem}
+.c{max-width:820px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:2rem}
+h1,h2,h3{color:#0d9488}a{color:#0d9488}</style></head>
+<body><div class="c"><h1>Privacy Policy for PhysioAI</h1>
+<p><strong>Effective Date:</strong> October 26, 2026<br>
+<strong>Last Updated:</strong> December 10, 2026<br>
+<strong>Application Name:</strong> PhysioAI (<code class="notranslate">com.health.physioai.app</code>)</p>
+<hr>
+<h2>1. Introduction</h2>
+<p>Welcome to <strong>PhysioAI</strong> ("we," "our," or "us"). PhysioAI is an intelligent physiotherapy guidance, exercise coaching, and recovery companion application. We are committed to protecting the privacy and security of your personal and health-related information.</p>
+<p>This Privacy Policy explains what information we collect, how we use and protect it, and your rights regarding your data when you use the PhysioAI mobile application (Android and iOS).</p>
+<hr>
+<h2>2. Medical Disclaimer</h2>
+<p><strong>PhysioAI is a wellness, exercise guidance, and self-management tool and does NOT provide medical diagnoses, clinical treatment, or emergency medical advice.</strong> Always consult a licensed physiotherapist, physician, or qualified healthcare provider before starting any rehabilitation program. If you experience severe or worsening symptoms (such as numbness, tingling, loss of bowel/bladder control, or unexplained fever), stop exercising immediately and seek emergency medical care.</p>
+<hr>
+<h2>3. Information We Collect</h2>
+<h3>3.1 Account &amp; Profile Information</h3>
+<ul>
+<li><strong>Authentication Data:</strong> You may use PhysioAI anonymously (Guest Mode) or sign in using <strong>Google Sign-In</strong> or <strong>Sign in with Apple</strong> via Firebase Authentication. When you sign in, we receive your basic account identifier (such as your name, email address, and unique user ID) to synchronize your recovery plans across devices.</li>
+<li><strong>Profile Preferences:</strong> Optional profile details you provide during onboarding (such as age range, activity level, workstyle posture habits, and daily reminder preferences).</li>
+</ul>
+<h3>3.2 Health, Assessment &amp; Recovery Data</h3>
+<p>To generate personalized physiotherapy recovery plans and track your progress, the app processes information you voluntarily enter, including:</p>
+<ul>
+<li>Affected body region(s) selected on the interactive body map</li>
+<li>Self-reported pain scores (0–10 scale), symptom duration, and movement limitations</li>
+<li>Clinical safety screening responses</li>
+<li>Daily check-in logs, exercise completion records, and recovery streaks</li>
+</ul>
+<h3>3.3 Camera &amp; On-Device Pose Detection (<code class="notranslate">android.permission.CAMERA</code>)</h3>
+<ul>
+<li><strong>How It Works:</strong> PhysioAI includes an <strong>AI Camera Form Coach</strong> that uses your device's camera and on-device computer vision (Google ML Kit Pose Detection) to estimate skeletal joint angles and guide your exercise posture in real time.</li>
+<li><strong>100% On-Device Processing:</strong> All camera video frames and pose landmarks are processed <strong>locally in real time on your device's memory</strong>.</li>
+<li><strong>No Video Recording or Upload:</strong> PhysioAI <strong>never</strong> records, saves, stores, or uploads photos or video streams from your camera to any external server or cloud storage. Only summary session metrics (such as completed repetitions and form accuracy scores) are saved to your progress log.</li>
+</ul>
+<h3>3.4 Microphone &amp; Voice Input (Optional)</h3>
+<ul>
+<li>If you use voice-to-text input in the AI Physio Companion chat, audio is processed solely to transcribe your spoken question into text and is not stored by PhysioAI.</li>
+</ul>
+<h3>3.5 AI Physio Companion &amp; Third-Party AI Service (Google Gemini)</h3>
+<p>PhysioAI offers two AI modes for answering physiotherapy and recovery questions:</p>
+<ol>
+<li>
+<p><strong>Cloud AI Mode – Google Gemini (third-party AI service, opt-in):</strong> Before any data is sent, the app shows a permission prompt and sends nothing unless you tap <strong>Allow</strong>. You can withdraw permission at any time in <strong>Profile → AI Engine &amp; Privacy</strong>. When allowed, the app sends the following to <strong>Google LLC (Google Gemini API)</strong> through PhysioAI's secure backend over HTTPS:</p>
+<ul>
+<li>the chat messages and voice-dictation transcripts you submit;</li>
+<li>symptom descriptions and medical-report text you enter for explanation;</li>
+<li>recovery context: selected body region(s), pain score and duration, current plan day/phase and a short recent check-in summary.</li>
+</ul>
+<p><strong>What is never sent:</strong> camera video or photos, your name, email address, account ID or contact details. Please do not type government IDs, full medical-record numbers or financial data into prompts.<br>
+<strong>Why:</strong> solely to generate your answer. PhysioAI's backend does not store your prompt text; it keeps only per-account usage counters for rate limiting. Google processes the request under the Gemini API terms linked in section 6.</p>
+</li>
+<li>
+<p><strong>Private Offline AI Mode (Local model):</strong> If you download the optional offline model (<strong>Qwen 2.5 Physio Companion</strong>, ~400 MB) or decline cloud AI, your conversations are answered on your device and prompts are not sent to any cloud AI service.</p>
+</li>
+</ol>
+<h3>3.6 Device Diagnostics &amp; Crash Reporting (Opt-In Only)</h3>
+<ul>
+<li><strong>Firebase Crashlytics</strong> and <strong>Firebase Analytics</strong> are <strong>disabled by default</strong>. Only if you explicitly opt in under Profile Settings do we collect privacy-minimized crash logs and diagnostic events (with personal and health identifiers stripped) to fix bugs and improve stability.</li>
+</ul>
+<hr>
+<h2>4. How We Use Your Information</h2>
+<p>We use the collected information strictly to:</p>
+<ol>
+<li>Generate and adapt your personalized 14-day physiotherapy and mobility plans.</li>
+<li>Screen for clinical red-flag symptoms and display safety guidance when appropriate.</li>
+<li>Provide real-time exercise form feedback using on-device pose estimation.</li>
+<li>Deliver AI Physio Companion responses to your rehabilitation questions.</li>
+<li>Schedule local notifications for daily recovery check-ins and posture micro-breaks.</li>
+<li>Generate downloadable and shareable <strong>Clinical PDF Recovery Reports</strong> at your request.</li>
+<li>Sync your progress across devices when you choose to sign in.</li>
+</ol>
+<p>We <strong>never</strong> sell, rent, or trade your personal or health data to advertisers, data brokers, or third parties.</p>
+<hr>
+<h2>5. Data Storage &amp; Security</h2>
+<ul>
+<li><strong>Local-First Architecture:</strong> By default, your assessment results, check-ins, and preferences are stored locally on your device.</li>
+<li><strong>Cloud Synchronization:</strong> If you sign in with Google or Apple, your recovery plan and progress logs are securely synced to <strong>Google Cloud Firestore</strong> using encrypted connections (TLS/HTTPS) and isolated per authenticated user ID.</li>
+<li><strong>PDF Exports:</strong> When you use the <strong>"Export My Health Records (PDF)"</strong> feature, the PDF file is generated locally on your device and shared only with the destination you explicitly choose via your operating system's share sheet.</li>
+</ul>
+<hr>
+<h2>6. Third-Party Services</h2>
+<p>PhysioAI integrates the following trusted third-party infrastructure providers:</p>
+<ul>
+<li><strong>Google Firebase (Authentication, Cloud Firestore, Crashlytics, Analytics):</strong> <a href="https://firebase.google.com/support/privacy" rel="nofollow">https://firebase.google.com/support/privacy</a></li>
+<li><strong>Google ML Kit (On-Device Pose Detection):</strong> <a href="https://developers.google.com/ml-kit/terms" rel="nofollow">https://developers.google.com/ml-kit/terms</a></li>
+<li><strong>Google Gemini API (third-party Cloud AI Companion, only with your permission):</strong> receives the AI data listed in section 3.5. <a href="https://ai.google.dev/gemini-api/terms" rel="nofollow">https://ai.google.dev/gemini-api/terms</a></li>
+<li><strong>Apple Sign-In (iOS Authentication):</strong> <a href="https://www.apple.com/legal/privacy/" rel="nofollow">https://www.apple.com/legal/privacy/</a></li>
+</ul>
+<hr>
+<h2>7. Your Rights &amp; Data Control</h2>
+<p>You have full control over your data within PhysioAI at any time:</p>
+<ul>
+<li><strong>Export Your Data (Portability):</strong> Go to <strong>Profile → Export My Health Records (PDF)</strong> to download a complete summary of your assessments, pain trends, and exercise history.</li>
+<li><strong>Switch to Private Offline AI:</strong> Go to <strong>Profile → AI Engine &amp; Privacy</strong> and download the standalone <strong>Qwen 2.5 Physio Companion (~400 MB)</strong> model to run AI chat locally on your device.</li>
+<li><strong>Revoke Camera / Notification Permissions:</strong> You can disable Camera or Notification permissions at any time in your device's system settings (the app will automatically fall back to guided demonstration mode).</li>
+<li><strong>Delete Your Data &amp; Account:</strong> Go to <strong>Profile → Delete Recovery Records</strong> to erase recovery history, or <strong>Profile → Delete Account &amp; Data</strong> (or email us) to permanently delete your account, local data, and cloud-synced records.</li>
+</ul>
+<hr>
+<h2>8. Data Retention</h2>
+<ul>
+<li><strong>Guest / Local Data:</strong> Remains on your device until you clear app storage, use the in-app data reset option, or uninstall the application.</li>
+<li><strong>Authenticated Cloud Data:</strong> Retained in your secure Firestore account while your account is active, and permanently deleted within 30 days of an in-app account deletion or support deletion request.</li>
+</ul>
+<hr>
+<h2>9. Children's Privacy</h2>
+<p>PhysioAI is intended for general audiences aged <strong>16 and older</strong> (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children under 13 (or under 16 in the EEA/UK). If we learn that we have inadvertently collected such data, we will delete it promptly.</p>
+<hr>
+<h2>10. International Users (GDPR / CCPA / UK Data Protection)</h2>
+<p>Depending on your location, you have the right to access, rectify, export, restrict processing of, or erase your personal data, and to withdraw consent at any time. Because health and mobility inputs are sensitive data, we process them solely with your explicit consent to provide the physiotherapy features you request.</p>
+<hr>
+<h2>11. Changes to This Privacy Policy</h2>
+<p>We may update this Privacy Policy from time to time to reflect new features or regulatory requirements. Any updates will be posted on this page with an updated "Last Updated" date.</p>
+<hr>
+<h2>12. Contact Us</h2>
+<p>If you have any questions, privacy requests, or data deletion inquiries regarding PhysioAI, please contact us at:</p>
+<ul>
+<li><strong>Developer:</strong> Sultan Khan (trading as UJ Global)</li>
+<li><strong>Location:</strong> Thane, Maharashtra, India</li>
+<li><strong>Support Email:</strong> <a href="mailto:khansultan1@gmail.com">khansultan1@gmail.com</a></li>
+<li><strong>General Inquiries:</strong> <a href="mailto:hello@ujglobal.tech">hello@ujglobal.tech</a></li>
+<li><strong>Official Policy URL:</strong> <a href="https://khansultan1.github.io/physioai-legal/privacy-policy.html" rel="nofollow">https://khansultan1.github.io/physioai-legal/privacy-policy.html</a></li>
+</ul></div></body></html>
