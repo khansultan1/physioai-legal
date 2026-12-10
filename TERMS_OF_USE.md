@@ -38,7 +38,7 @@ You agree not to: reverse engineer or copy the app or its content; misuse, overl
 
 ## 5. AI Features
 
-The AI Physio Companion uses Google Gemini in the cloud and, optionally, a downloadable on-device model. Do not put sensitive personal or medical records in chat prompts. Cloud AI usage is rate limited. Camera-based form coaching runs on your device and does not record or upload video. See the Privacy Policy for details: https://ujglobal.tech/privacy/physio-ai
+The AI Physio Companion uses Google Gemini in the cloud and, optionally, a downloadable on-device model. Do not put sensitive personal or medical records in chat prompts. Cloud AI usage is rate limited. Camera-based form coaching runs on your device and does not record or upload video. See the Privacy Policy for details: https://khansultan1.github.io/physioai-legal/privacy-policy.html
 
 ## 6. Intellectual Property
 
